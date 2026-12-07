@@ -47,6 +47,7 @@ const malaika = {
   status: "Building my Final Year Project (FYP)",
   openTo: ["Internships", "Junior Frontend roles", "Collaboration on web projects"],
 };
+  otherSkills: ["Video Editing", "AI Video Creation", "Working with AI tools"],
 ```
 
 ---
@@ -66,7 +67,7 @@ const malaika = {
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
-
+<p align="center">🎬 Beyond code: video editing • AI video creation • using AI tools to build and learn faster</p>
 ---
 
 ## 🚀 Featured Projects
