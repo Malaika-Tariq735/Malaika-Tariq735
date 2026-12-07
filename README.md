@@ -50,7 +50,7 @@ const malaika = {
   otherSkills: ["Video Editing", "AI Video Creation", "Working with AI tools"],
 ```
 
----
+
 
 ## 🛠️ Tech Stack
 
